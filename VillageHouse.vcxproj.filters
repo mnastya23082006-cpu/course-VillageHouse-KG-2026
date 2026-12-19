@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Исходные файлы"><UniqueIdentifier>{CE317AC1-2126-552A-ADB1-8FF648A884CD}</UniqueIdentifier></Filter>
+    <Filter Include="Модели"><UniqueIdentifier>{A296B90F-9864-4B10-8818-B935767A3245}</UniqueIdentifier></Filter>
+    <ClCompile Include="src\Obj.cpp"><Filter>Исходные файлы</Filter></ClCompile>
+    <None Include="models\License-bench.txt"><Filter>Модели</Filter></None>
+    <None Include="models\License-NatureKit.txt"><Filter>Модели</Filter></None>
+    <None Include="models\bench.mtl"><Filter>Модели</Filter></None>
+    <None Include="models\bench.obj"><Filter>Модели</Filter></None>
+    <None Include="models\fence_simpleCenter.mtl"><Filter>Модели</Filter></None>
+    <None Include="models\tree_oak.mtl"><Filter>Модели</Filter></None>
+    <None Include="models\fence_simpleCenter.obj"><Filter>Модели</Filter></None>
+    <None Include="models\well.obj"><Filter>Модели</Filter></None>
+    <None Include="models\well.mtl"><Filter>Модели</Filter></None>
+    <None Include="models\License-MedievalWell.txt"><Filter>Модели</Filter></None>
+    <None Include="models\flower_purpleC.obj"><Filter>Модели</Filter></None>
+    <None Include="models\flower_purpleC.mtl"><Filter>Модели</Filter></None>
+    <None Include="models\tree_oak.obj"><Filter>Модели</Filter></None>
+    <ClCompile Include="src\Cottage.cpp"><Filter>Исходные файлы</Filter></ClCompile>
+    <ClCompile Include="src\Garden.cpp"><Filter>Исходные файлы</Filter></ClCompile>
+    <ClCompile Include="src\Nature.cpp"><Filter>Исходные файлы</Filter></ClCompile>
+    <ClCompile Include="src\Renderer.cpp"><Filter>Исходные файлы</Filter></ClCompile>
+    <ClCompile Include="src\Scene.cpp"><Filter>Исходные файлы</Filter></ClCompile>
+    <ClCompile Include="src\main.cpp"><Filter>Исходные файлы</Filter></ClCompile>
+    <Filter Include="Заголовочные файлы"><UniqueIdentifier>{07A33423-881E-5436-9552-2FD479311F0B}</UniqueIdentifier></Filter>
+    <ClInclude Include="src\Renderer.h"><Filter>Заголовочные файлы</Filter></ClInclude>
+    <ClInclude Include="src\Scene.h"><Filter>Заголовочные файлы</Filter></ClInclude>
+    <Filter Include="GLFW"><UniqueIdentifier>{7404D8F2-152E-5558-80E7-219F17AD0A55}</UniqueIdentifier></Filter>
+    <ClCompile Include="deps\glfw\src\context.c"><Filter>GLFW</Filter></ClCompile>
+    <ClCompile Include="deps\glfw\src\egl_context.c"><Filter>GLFW</Filter></ClCompile>
+    <ClCompile Include="deps\glfw\src\init.c"><Filter>GLFW</Filter></ClCompile>
+    <ClCompile Include="deps\glfw\src\input.c"><Filter>GLFW</Filter></ClCompile>
+    <ClCompile Include="deps\glfw\src\monitor.c"><Filter>GLFW</Filter></ClCompile>
+    <ClCompile Include="deps\glfw\src\null_init.c"><Filter>GLFW</Filter></ClCompile>
+    <ClCompile Include="deps\glfw\src\null_joystick.c"><Filter>GLFW</Filter></ClCompile>
+    <ClCompile Include="deps\glfw\src\null_monitor.c"><Filter>GLFW</Filter></ClCompile>
+    <ClCompile Include="deps\glfw\src\null_window.c"><Filter>GLFW</Filter></ClCompile>
+    <ClCompile Include="deps\glfw\src\osmesa_context.c"><Filter>GLFW</Filter></ClCompile>
+    <ClCompile Include="deps\glfw\src\platform.c"><Filter>GLFW</Filter></ClCompile>
+    <ClCompile Include="deps\glfw\src\vulkan.c"><Filter>GLFW</Filter></ClCompile>
+    <ClCompile Include="deps\glfw\src\wgl_context.c"><Filter>GLFW</Filter></ClCompile>
+    <ClCompile Include="deps\glfw\src\win32_init.c"><Filter>GLFW</Filter></ClCompile>
+    <ClCompile Include="deps\glfw\src\win32_joystick.c"><Filter>GLFW</Filter></ClCompile>
+    <ClCompile Include="deps\glfw\src\win32_module.c"><Filter>GLFW</Filter></ClCompile>
+    <ClCompile Include="deps\glfw\src\win32_monitor.c"><Filter>GLFW</Filter></ClCompile>
+    <ClCompile Include="deps\glfw\src\win32_thread.c"><Filter>GLFW</Filter></ClCompile>
+    <ClCompile Include="deps\glfw\src\win32_time.c"><Filter>GLFW</Filter></ClCompile>
+    <ClCompile Include="deps\glfw\src\win32_window.c"><Filter>GLFW</Filter></ClCompile>
+    <ClCompile Include="deps\glfw\src\window.c"><Filter>GLFW</Filter></ClCompile>
+    <Filter Include="GLEW"><UniqueIdentifier>{6C2C6CC9-3779-55F1-A223-A70FC42ADFA3}</UniqueIdentifier></Filter>
+    <ClCompile Include="deps\glew\src\glew.c"><Filter>GLEW</Filter></ClCompile>
+    <Filter Include="stb"><UniqueIdentifier>{A198FFFC-4EAD-53C8-8E12-6EDD2BC52C71}</UniqueIdentifier></Filter>
+    <ClInclude Include="deps\stb_image.h"><Filter>stb</Filter></ClInclude>
+    <Filter Include="Шейдеры"><UniqueIdentifier>{2C704F4A-B3FF-530C-BAD8-D95864945E1A}</UniqueIdentifier></Filter>
+    <None Include="shaders\scene.frag"><Filter>Шейдеры</Filter></None>
+    <None Include="shaders\scene.vert"><Filter>Шейдеры</Filter></None>
+    <Filter Include="Текстуры"><UniqueIdentifier>{3C2F033A-F0D1-58D3-9D11-7D0FF659AF92}</UniqueIdentifier></Filter>
+    <Image Include="textures\grass.png"><Filter>Текстуры</Filter></Image>
+    <Image Include="textures\path.png"><Filter>Текстуры</Filter></Image>
+    <Image Include="textures\plain.png"><Filter>Текстуры</Filter></Image>
+    <Image Include="textures\stone.png"><Filter>Текстуры</Filter></Image>
+    <Image Include="textures\wood.png"><Filter>Текстуры</Filter></Image>
+  </ItemGroup>
+</Project>
